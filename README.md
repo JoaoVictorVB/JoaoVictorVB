@@ -12,6 +12,8 @@ Também possuo experiência liderando equipes de desenvolvimento e trabalhando c
 
 Sempre aprendendo e construindo.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joao-victor-sc/)
+
 ### Tecnologias:
 
 #### Languages:
@@ -28,6 +30,7 @@ Sempre aprendendo e construindo.
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![BullMQ](https://img.shields.io/badge/BullMQ-EA4C89?style=for-the-badge&logo=redis&logoColor=white)
+
 #### Front-end:
 
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
